@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI 设计作品集</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#f5f5f7;font-family:-apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif;color:#1d1d1f}
+  main{max-width:1200px;margin:0 auto;padding:24px 16px 80px}
+  img{display:block;width:100%;height:auto;margin:0 auto 24px;border-radius:6px;box-shadow:0 2px 12px rgba(0,0,0,.08);background:#fff}
+</style>
+</head>
+<body>
+<main id="main"></main>
+<script>
+  const TOTAL = 56;
+  const main = document.getElementById('main');
+  for (let i = 1; i <= TOTAL; i++) {
+    const img = document.createElement('img');
+    img.src = `images/${i}.png`;
+    img.alt = `设计稿 ${i}`;
+    img.loading = 'lazy';
+    main.appendChild(img);
+  }
+</script>
+</body>
+</html>
